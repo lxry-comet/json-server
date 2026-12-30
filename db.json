@@ -2541,8 +2541,11 @@
       "userNickName": "ralts",
       "userAvatar": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/280.png",
       "indicesSelectedModels": [
+        "0004",
         "0008",
-        "0018"
+        "0013",
+        "0018",
+        "0021"
       ],
       "id": "wvQYvI-GlcA"
     },
@@ -2559,6 +2562,17 @@
         "0019"
       ],
       "id": "PGrPa49qHj0"
+    },
+    {
+      "userName": "user10",
+      "userEmail": "user10@gmail.com",
+      "userPassword": "u10",
+      "userExperience": "junior",
+      "userAge": "18-25",
+      "userNickName": "poipole",
+      "userAvatar": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/803.png",
+      "indicesSelectedModels": [],
+      "id": "5KGKuCGLTxY"
     }
   ],
   "usersAircrafts": [
@@ -2678,5 +2692,6 @@
       ],
       "id": "PGrPa49qHj0"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
