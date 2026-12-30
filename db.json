@@ -2559,61 +2559,6 @@
         "0019"
       ],
       "id": "PGrPa49qHj0"
-    },
-    {
-      "userName": "user10",
-      "userEmail": "user10@gmail.com",
-      "userPassword": "u10",
-      "userExperience": "junior",
-      "userAge": "18-25",
-      "userNickName": "linoone",
-      "userAvatar": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/264.png",
-      "indicesSelectedModels": [],
-      "id": "VkGYbz9aW1Y"
-    },
-    {
-      "userName": "user11",
-      "userEmail": "user11@gmail.com",
-      "userPassword": "u11",
-      "userExperience": "junior",
-      "userAge": "18-25",
-      "userNickName": "spinda",
-      "userAvatar": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/327.png",
-      "indicesSelectedModels": [],
-      "id": "kJojyjkyHas"
-    },
-    {
-      "userName": "user12",
-      "userEmail": "user12@gmail.com",
-      "userPassword": "u12",
-      "userExperience": "middle",
-      "userAge": "18-25",
-      "userNickName": "feebas",
-      "userAvatar": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/349.png",
-      "indicesSelectedModels": [],
-      "id": "Srsy94YOllc"
-    },
-    {
-      "userName": "user13",
-      "userEmail": "user13@gmail.com",
-      "userPassword": "u13",
-      "userExperience": "senior",
-      "userAge": "26-35",
-      "userNickName": "decidueye",
-      "userAvatar": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/724.png",
-      "indicesSelectedModels": [],
-      "id": "_1Dnpw7yHuU"
-    },
-    {
-      "userName": "user14",
-      "userEmail": "user14@gmail.com",
-      "userPassword": "u14",
-      "userExperience": "middle",
-      "userAge": "18-25",
-      "userNickName": "nosepass",
-      "userAvatar": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/299.png",
-      "indicesSelectedModels": [],
-      "id": "wQnTINGKmu0"
     }
   ],
   "usersAircrafts": [
@@ -2733,6 +2678,5 @@
       ],
       "id": "PGrPa49qHj0"
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ]
 }
